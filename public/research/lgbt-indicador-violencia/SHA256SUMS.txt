@@ -1,9 +1,16 @@
 # Edição web dos PDFs (Ghostscript 10.08.0, -dPDFSETTINGS=/ebook): mesmas páginas e mesmo texto; bytes diferentes do depósito.
 # Motivo: o Google Acadêmico não indexa arquivo acima de 5 MB. Os PDFs originais, byte a byte, estão nos DOIs:
 # pt-BR https://doi.org/10.5281/zenodo.24487046 · en https://doi.org/10.5281/zenodo.24487061
+# es, it e he não têm DOI próprio: o original de cada uma (SHA-256 abaixo) é a edição traduzida do mesmo artigo, exportada junto com as de pt-BR e en; não está depositado.
 # Edição web:
 2986d5bc2e54211cf728aa080e473041ebfc47c8c8c563fcc404e038bb95295b  lgbt-indicador-violencia.pdf
 eac16937a07981b4d0a517f64ccd1a12b1271fea770a2aaeb4663bff02c7e80c  lgbt-indicador-violencia-en.pdf
-# Originais (depósito Zenodo):
+02e846312e84bcaaaa0d4b50c0c0c5e1102a60f5a2f38ee9c42a90a65a0122f2  lgbt-indicador-violencia-es.pdf
+7e8d7b27ab0660d4ce060f1bbcbedcb37535ef4ac3c8cb2c591fdcd9d50999f0  lgbt-indicador-violencia-it.pdf
+0b3c4d26f7be8f6950582ef51bc9068f01b457aba889902251552e309189f9e4  lgbt-indicador-violencia-he.pdf
+# Originais (pt-BR e en no depósito Zenodo; es, it e he não depositados):
 a907e84cc0701690ba156bd2351808dba0889481534466d0be55f616a02135b7  paper-final.pdf
 5443c5e107fcde452e2d96ceeaf50e5dd6dcfe998e0737329ddd307910e6a314  paper-final-en.pdf
+5be8d0e1dcd27a185db26e0919383d3aa371df7f4dfcf78d71bf6cfdbe00116f  paper-final-es.pdf
+51975685cfa2425bf07ba2b314ec558abcc7bd14c9155b89af46254cdaf62f0a  paper-final-it.pdf
+57da6377bc94f1addc976eae91b3b525d77dee92ca114be4ada08af80f319e7a  paper-final-he.pdf
