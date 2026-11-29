@@ -27,8 +27,8 @@ const PDF_MAX_BYTES = 5 * 1024 * 1024;
 
 describe('data/research.ts — registro dos papers', () => {
   it('tem 7 papers com slugs únicos', () => {
-    expect(researchPapers.length).toBe(7);
-    expect(new Set(researchPapers.map((p) => p.slug)).size).toBe(7);
+    expect(researchPapers.length).toBe(8);
+    expect(new Set(researchPapers.map((p) => p.slug)).size).toBe(8);
   });
 
   it('todo locale em `bodies` tem corpo em content/research/<slug>/, e o original está entre eles', () => {

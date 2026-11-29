@@ -1,0 +1,9 @@
+# Edição web dos PDFs (Ghostscript 10.08.0, -dPDFSETTINGS=/ebook): mesmas páginas e mesmo texto; bytes diferentes do depósito.
+# Motivo: o Google Acadêmico não indexa arquivo acima de 5 MB. Os PDFs originais, byte a byte, estão nos DOIs:
+# pt-BR https://doi.org/10.5281/zenodo.24487046 · en https://doi.org/10.5281/zenodo.24487061
+# Edição web:
+2986d5bc2e54211cf728aa080e473041ebfc47c8c8c563fcc404e038bb95295b  lgbt-indicador-violencia.pdf
+eac16937a07981b4d0a517f64ccd1a12b1271fea770a2aaeb4663bff02c7e80c  lgbt-indicador-violencia-en.pdf
+# Originais (depósito Zenodo):
+a907e84cc0701690ba156bd2351808dba0889481534466d0be55f616a02135b7  paper-final.pdf
+5443c5e107fcde452e2d96ceeaf50e5dd6dcfe998e0737329ddd307910e6a314  paper-final-en.pdf

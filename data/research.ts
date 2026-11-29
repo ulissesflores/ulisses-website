@@ -282,6 +282,41 @@ export const researchPapers: readonly ResearchPaper[] = [
     bibtex: "@techreport{floressentence2026,\n  author      = {Flores, Carlos Ulisses},\n  title       = {One Sentence Before the Plan: A Pre-Registered Confirmatory Study of Pre-Mortem Prompting in LLM Coding Agents},\n  year        = {2026},\n  number      = {Codex Hash Research Report 2026-03},\n  version     = {1.0},\n  institution = {Codex Hash Research Laboratory},\n  publisher   = {Zenodo},\n  doi         = {10.5281/zenodo.24410437},\n  url         = {https://doi.org/10.5281/zenodo.24410437}\n}",
     updates: [],
   },
+  {
+    slug: 'lgbt-indicador-violencia',
+    title: "Mortalidade e violência contra pessoas LGBT+ no Brasil: o que os dados públicos permitem afirmar — uma auditoria de fontes e indicadores, 2010–2026",
+    language: 'pt-br',
+    bodies: ['pt-br', 'en'],
+    abstracts: {
+      'pt-br': "O debate sobre violência contra lésbicas, gays, bissexuais, travestis e transexuais (LGBT+) opõe duas frases: o país é o que mais mata; os números são inventados. Na Pesquisa Nacional de Saúde de 2019 (Instituto Brasileiro de Geografia e Estatística, 2022a), 14,70% dos adultos de orientação não heterossexual (LGB+) relataram violência física, contra 3,82% dos heterossexuais, razão ajustada 2,82 (intervalo de 95%, 2,16 a 3,68). Boletins de homofobia e transfobia (registros, não violência) subiram de 783 em 2022 a 3.481 em 2025 (Fórum Brasileiro de Segurança Pública [FBSP], 2024, 2025, 2026). Sem orientação sexual e identidade de gênero no óbito, não há taxa nacional de mortalidade LGBT+ (Ministério da Saúde, 2022). De 160 casos da lista do Grupo Gay da Bahia (GGB, 2020), 50 tinham morte violenta e condição LGBT+ confirmadas pela fonte citada (48 por notícia; confirmação indicativa). Nas fontes examinadas, não existe indicador confiável de violência motivada por LGBTfobia; a lista não é taxa nem total, e caso não verificado não prova invenção. Após 67 trocas de partido do governador, o homicídio do estado (toda a população), relativo ao nacional, variou −0,7% (mediana), contra +4,6% sem troca, diferença que não resiste à correção para seis testes; nas 21 trocas sem outra no estado dois anos antes ou depois, −10,2%, contra +6,7%, a única que persiste com as mortes de causa indeterminada. É comparação exploratória, com valores de *p* otimistas; mostra coincidência, não efeito do governo. Medir tendência exige pesquisa repetida; contar mortes, o campo no óbito ou cadastros ligados.",
+      'en': "Brazilian debate on violence against lesbian, gay, bisexual, and transgender (LGBT+) people opposes two stock phrases: the country kills the most; the numbers are invented. In the 2019 National Health Survey (Instituto Brasileiro de Geografia e Estatística, 2022a), 14.70% of non-heterosexual (LGB+) adults reported physical violence, against 3.82% of heterosexuals, adjusted ratio 2.82 (95% interval, 2.16 to 3.68). Police reports of homophobia and transphobia (records, not violence) rose from 783 in 2022 to 3,481 in 2025 (Fórum Brasileiro de Segurança Pública [FBSP], 2024, 2025, 2026). Without orientation and identity on death certificates, no national LGBT+ mortality rate exists (Ministério da Saúde, 2022). Of 160 cases sampled from the Grupo Gay da Bahia (GGB, 2020) list, 50 had violent death and LGBT+ status confirmed by the cited source (48 by news reports; indicative confirmation). In the sources examined, no reliable indicator of violence motivated by LGBTphobia exists; the list is neither rate nor total, and unverified cases are not thereby invented. After 67 changes of governor's party, state homicide (whole population), relative to Brazil's, changed by −0.7% (median), against +4.6% without change, a difference that fails correction for six tests; across the 21 changes with no other in the state two years before or after, −10.2%, against +6.7%, the only one that persists with deaths of undetermined cause added. This exploratory comparison has optimistic *p*-values and shows coincidence, not an effect of government. Measuring trends requires a repeated survey; counting deaths, the field on the death certificate or a registry linkage.",
+    },
+    keywords: {
+      'pt-br': ["violência", "LGBT+", "mortalidade", "subnotificação", "estatísticas públicas", "direitos humanos"],
+      'en': ["violence", "LGBT+", "mortality", "underreporting", "public statistics", "human rights"],
+    },
+    publishedAt: '2026-11-27',
+    updatedAt: '2026-11-27',
+    version: '1.0.0',
+    status: 'technical-report',
+    reportNumber: 'Codex Hash Research Report 2026-10',
+    // Zenodo 24487046 e 24487061: license cc-by-4.0
+    textLicense: { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' },
+    doi: { value: '10.5281/zenodo.24487046', object: 'publication' },
+    repository: 'https://github.com/ulissesflores/lgbt-indicador-violencia',
+    // relações declaradas no registro Zenodo 24487046 (related_identifiers)
+    related: [
+      { relation: 'IsSourceOf', url: 'https://doi.org/10.5281/zenodo.24487061', label: 'English edition — 10.5281/zenodo.24487061' },
+      { relation: 'IsSupplementedBy', url: 'https://doi.org/10.5281/zenodo.23873858', label: 'Data and code package — 10.5281/zenodo.23873858' },
+    ],
+    // edição web (< 5 MB, limite do Google Acadêmico) dos PDFs dos DOIs; SHA-256 de ambos em SHA256SUMS.txt
+    pdf: {
+      'pt-br': { path: '/research/lgbt-indicador-violencia/lgbt-indicador-violencia.pdf', pages: 174, bytes: 4808512 },
+      'en': { path: '/research/lgbt-indicador-violencia/lgbt-indicador-violencia-en.pdf', pages: 178, bytes: 4560026 },
+    },
+    bibtex: "@techreport{flores2026lgbt,\n  author      = {Flores, Carlos Ulisses},\n  title       = {Mortalidade e violência contra pessoas LGBT+ no Brasil: o que os dados públicos permitem afirmar — uma auditoria de fontes e indicadores, 2010–2026},\n  year        = {2026},\n  number      = {Codex Hash Research Report 2026-10},\n  version     = {1.0.0},\n  institution = {Codex Hash Research Laboratory},\n  publisher   = {Zenodo},\n  doi         = {10.5281/zenodo.24487046},\n  url         = {https://doi.org/10.5281/zenodo.24487046}\n}",
+    updates: [],
+  },
 ];
 
 export function findResearchPaper(slug: string): ResearchPaper | undefined {
