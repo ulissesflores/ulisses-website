@@ -734,9 +734,9 @@ export const upkfMeta = {
       "programmingLanguage": "Python",
       "runtimePlatform": "Python 3.10+",
       "name": {
-        "pt-BR": "O Limiar Importa Mais que o Modelo — Dominância do Ponto de Operação na Detecção de Fraude em Cartões (paper + pacote de replicação)",
-        "en": "The Threshold Matters More than the Model — Operating-Point Dominance in Credit-Card Fraud Detection (paper + replication package)",
-        "es": "El Umbral Importa Más que el Modelo — Dominancia del Punto de Operación en la Detección de Fraude con Tarjetas (paper + paquete de replicación)"
+        "pt-BR": "Quando o limiar importa mais que o modelo: reponderação de classe e dominância do ponto de operação na detecção de fraude em cartões (paper + pacote de replicação)",
+        "en": "When the threshold matters more than the model: class reweighting and operating-point dominance in card fraud detection (paper + replication package)",
+        "es": "Cuando el umbral importa más que el modelo: reponderación de clases y dominancia del punto de operación en la detección de fraude con tarjetas (paper + paquete de replicación)"
       },
       "description": {
         "pt-BR": "Estudo de caso confirmatório e auditável no benchmark ULB/Worldline: decompõe o desempenho operacional em efeito do ponto de operação (limiar de decisão) versus efeito da escolha de arquitetura (MLP, regressão logística, autoencoder, isolation forest), sob protocolo sem vazamento de pré-processamento.",
@@ -762,6 +762,11 @@ export const upkfMeta = {
           "version": "1.0.1",
           "doi": "10.5281/zenodo.21708992",
           "doiUrl": "https://doi.org/10.5281/zenodo.21708992"
+        },
+        {
+          "version": "1.2.1",
+          "doi": "10.5281/zenodo.25081828",
+          "doiUrl": "https://doi.org/10.5281/zenodo.25081828"
         }
       ]
     }
@@ -1082,15 +1087,15 @@ export const upkfMeta = {
     "sourceMd": "/upkf-source.md"
   },
   "jsonldCoverage": {
-    "markdownBytes": 95982,
-    "markdownLines": 1567,
+    "markdownBytes": 96162,
+    "markdownLines": 1568,
     "sectionCount": 108,
     "siteGraphNodes": 43,
     "publicGraphNodes": 187,
     "fullGraphNodes": 296,
     "siteJsonldBytes": 28992,
-    "publicJsonldBytes": 176895,
-    "fullJsonldBytes": 293002,
+    "publicJsonldBytes": 177048,
+    "fullJsonldBytes": 293336,
     "corpusFiles": 0,
     "corpusSnippets": 0,
     "corpusDirs": [],

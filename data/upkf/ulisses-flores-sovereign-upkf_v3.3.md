@@ -891,14 +891,15 @@ Competências Interpessoais, Habilidades Analíticas.
 - doi_url: https://doi.org/10.5281/zenodo.21708708
 - releases:
   - version: 1.0.1 | doi: 10.5281/zenodo.21708992 | doi_url: https://doi.org/10.5281/zenodo.21708992
+  - version: 1.2.1 | doi: 10.5281/zenodo.25081828 | doi_url: https://doi.org/10.5281/zenodo.25081828
 - license: Apache-2.0
 - license_url: https://spdx.org/licenses/Apache-2.0.html
 - programmingLanguage: Python
 - runtimePlatform: Python 3.10+
 - name:
-    pt-BR: O Limiar Importa Mais que o Modelo — Dominância do Ponto de Operação na Detecção de Fraude em Cartões (paper + pacote de replicação)
-    en: The Threshold Matters More than the Model — Operating-Point Dominance in Credit-Card Fraud Detection (paper + replication package)
-    es: El Umbral Importa Más que el Modelo — Dominancia del Punto de Operación en la Detección de Fraude con Tarjetas (paper + paquete de replicación)
+    pt-BR: Quando o limiar importa mais que o modelo: reponderação de classe e dominância do ponto de operação na detecção de fraude em cartões (paper + pacote de replicação)
+    en: When the threshold matters more than the model: class reweighting and operating-point dominance in card fraud detection (paper + replication package)
+    es: Cuando el umbral importa más que el modelo: reponderación de clases y dominancia del punto de operación en la detección de fraude con tarjetas (paper + paquete de replicación)
 - description:
     pt-BR: >
       Estudo de caso confirmatório e auditável no benchmark ULB/Worldline: decompõe o desempenho

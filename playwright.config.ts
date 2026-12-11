@@ -31,7 +31,9 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      // Chrome do sistema (channel 'chrome'), não o Chromium baixado pelo Playwright:
+      // a máquina não guarda o Chrome for Testing (regra da casa, 2026-12-11).
+      use: { ...devices['Desktop Chrome'], channel: 'chrome' },
     },
     /*
      * Mobile é 34% das impressões do site — e defeitos que só existem no celular
@@ -44,7 +46,7 @@ export default defineConfig({
       // Viewport do iPhone 13 sobre Chromium, e não o WebKit que o preset traz por
       // padrão: é assim que a auditoria de 2026-07-30 reproduziu o defeito, e evita
       // exigir um binário de browser a mais só para o gate rodar.
-      use: { ...devices['iPhone 13'], browserName: 'chromium' },
+      use: { ...devices['iPhone 13'], browserName: 'chromium', channel: 'chrome' },
     },
   ],
 
